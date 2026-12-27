@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Gourav Singh — Full Stack Developer, Systems Builder, Practical AI practitioner, and upcoming GyanSys intern building dependable software."
+      content="Gourav Singh — Full Stack Developer, Systems Builder and Practical AI practitioner building dependable software."
     />
     <title>Gourav Singh | Full Stack Developer &amp; Systems Builder</title>
     <style>
@@ -436,20 +436,6 @@
         color: var(--accent);
         font-size: 13px;
         line-height: 1.8;
-      }
-
-      .hero-status {
-        display: block;
-        margin-top: 10px;
-        color: var(--accent);
-        font-size: 10px;
-        font-weight: 500;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-      }
-
-      .hero-status::before {
-        content: "// ";
       }
 
       .muted {
@@ -1766,260 +1752,6 @@
         padding: 34px;
       }
 
-      .future-panel {
-        position: relative;
-        overflow: hidden;
-        padding: clamp(24px, 4vw, 48px);
-      }
-
-      .future-panel::after {
-        content: "07";
-        position: absolute;
-        top: 18px;
-        right: 24px;
-        color: rgba(0, 255, 240, 0.045);
-        font: 900 clamp(76px, 13vw, 150px)/1 "Orbitron", sans-serif;
-        pointer-events: none;
-      }
-
-      .future-command {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 20px;
-        margin: calc(clamp(24px, 4vw, 48px) * -1) calc(clamp(24px, 4vw, 48px) * -1) 38px;
-        border-bottom: 0.5px solid var(--border);
-        background: #000;
-        padding: 13px clamp(24px, 4vw, 48px);
-        color: var(--accent3);
-        font-size: 11px;
-        letter-spacing: 0.04em;
-      }
-
-      .future-command-meta {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: flex-end;
-        gap: 8px 18px;
-        color: var(--text2);
-        font-size: 9px;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-      }
-
-      .future-command-meta b {
-        color: var(--success);
-        font-weight: 700;
-      }
-
-      .future-header {
-        position: relative;
-        z-index: 1;
-        display: grid;
-        grid-template-columns: minmax(0, 1.4fr) minmax(220px, 0.6fr);
-        gap: 44px;
-        align-items: end;
-      }
-
-      .future-header h2 {
-        max-width: 900px;
-        margin: 0;
-        font-size: clamp(38px, 6vw, 76px);
-        line-height: 0.98;
-        text-transform: none;
-      }
-
-      .future-subtitle {
-        margin: 0 0 5px;
-        border-left: 1px solid var(--accent2);
-        padding-left: 18px;
-        color: var(--text2);
-        font-size: 13px;
-        line-height: 1.7;
-      }
-
-      .future-manifesto {
-        display: grid;
-        gap: 18px;
-        max-width: 72ch;
-        margin: 42px 0 56px;
-      }
-
-      .future-manifesto p {
-        margin: 0;
-        color: var(--text);
-        font-size: clamp(13px, 1.35vw, 15px);
-        line-height: 1.75;
-        letter-spacing: normal;
-      }
-
-      .future-kicker {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        margin-bottom: 24px;
-        color: var(--accent);
-        font-size: 10px;
-        font-weight: 700;
-        letter-spacing: 0.15em;
-        text-transform: uppercase;
-      }
-
-      .future-kicker::after {
-        content: "";
-        width: 72px;
-        height: 1px;
-        background: linear-gradient(90deg, var(--accent), transparent);
-      }
-
-      .future-path {
-        position: relative;
-        display: grid;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 22px;
-      }
-
-      .future-path::before {
-        content: "";
-        position: absolute;
-        top: 19px;
-        left: 20px;
-        right: 20px;
-        height: 1px;
-        background: linear-gradient(90deg, var(--accent), rgba(0, 255, 240, 0.22) 68%, var(--accent2));
-        transform: scaleX(0);
-        transform-origin: left;
-        transition: transform 900ms cubic-bezier(0.22, 1, 0.36, 1) 180ms;
-      }
-
-      .future-panel.in .future-path::before {
-        transform: scaleX(1);
-      }
-
-      .future-stage {
-        position: relative;
-        z-index: 1;
-        opacity: 0;
-        transform: translateY(18px);
-        transition: opacity 520ms ease calc(240ms + var(--i) * 100ms), transform 520ms ease calc(240ms + var(--i) * 100ms);
-      }
-
-      .future-panel.in .future-stage {
-        opacity: 1;
-        transform: translateY(0);
-      }
-
-      .future-marker {
-        display: grid;
-        place-items: center;
-        width: 40px;
-        height: 40px;
-        margin-bottom: 18px;
-        border: 1px solid var(--accent);
-        border-radius: 50%;
-        background: var(--bg2);
-        color: var(--accent);
-        font-size: 10px;
-        font-weight: 800;
-        box-shadow: 0 0 18px rgba(0, 255, 240, 0.1);
-      }
-
-      .future-stage:last-child .future-marker {
-        border-color: var(--accent2);
-        color: var(--accent2);
-      }
-
-      .future-stage-label {
-        display: block;
-        margin-bottom: 9px;
-        color: var(--success);
-        font-size: 9px;
-        font-weight: 700;
-        letter-spacing: 0.14em;
-        text-transform: uppercase;
-      }
-
-      .future-stage h3 {
-        margin: 0 0 12px;
-        color: var(--text);
-        font-size: clamp(17px, 1.8vw, 22px);
-        line-height: 1.18;
-        text-transform: none;
-      }
-
-      .future-stage p {
-        margin: 0;
-        color: var(--text2);
-        font-size: 11px;
-        line-height: 1.75;
-        letter-spacing: normal;
-      }
-
-      .future-principles {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 12px;
-        margin-top: 56px;
-      }
-
-      .future-principle {
-        display: grid;
-        grid-template-columns: 32px 1fr;
-        gap: 12px;
-        align-items: start;
-        border: 0.5px solid var(--border);
-        border-radius: 12px;
-        background: var(--bg3);
-        padding: 18px;
-      }
-
-      .future-principle-mark {
-        color: var(--accent2);
-        font-size: 14px;
-        line-height: 1;
-      }
-
-      .future-principle strong {
-        display: block;
-        margin-bottom: 7px;
-        color: var(--accent);
-        font-size: 11px;
-        letter-spacing: 0.14em;
-      }
-
-      .future-principle p {
-        margin: 0;
-        color: var(--text2);
-        font-size: 12px;
-        line-height: 1.7;
-      }
-
-      .future-close {
-        margin-top: 22px;
-        border: 0.5px solid rgba(255, 45, 120, 0.32);
-        border-radius: 12px;
-        background: rgba(255, 45, 120, 0.035);
-        padding: 20px;
-      }
-
-      .future-close-code {
-        display: block;
-        margin-bottom: 10px;
-        color: var(--accent2);
-        font-size: 9px;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-      }
-
-      .future-close p {
-        max-width: 78ch;
-        margin: 0;
-        color: var(--text);
-        font-size: clamp(13px, 1.5vw, 16px);
-        line-height: 1.7;
-        letter-spacing: normal;
-      }
-
       .availability {
         display: inline-flex;
         align-items: center;
@@ -2672,82 +2404,6 @@
           padding: 18px;
         }
 
-        .future-panel {
-          padding: 22px;
-        }
-
-        .future-panel::after {
-          top: 72px;
-          right: 12px;
-          font-size: 78px;
-        }
-
-        .future-command {
-          align-items: flex-start;
-          flex-direction: column;
-          gap: 8px;
-          margin: -22px -22px 30px;
-          padding: 12px 22px;
-        }
-
-        .future-command-meta {
-          justify-content: flex-start;
-        }
-
-        .future-header {
-          grid-template-columns: 1fr;
-          gap: 20px;
-        }
-
-        .future-header h2 {
-          font-size: clamp(34px, 9.5vw, 54px);
-        }
-
-        .future-subtitle {
-          max-width: 34ch;
-        }
-
-        .future-manifesto {
-          margin: 34px 0 46px;
-        }
-
-        .future-path {
-          grid-template-columns: 1fr;
-          gap: 30px;
-          padding-left: 48px;
-        }
-
-        .future-path::before {
-          top: 20px;
-          bottom: 20px;
-          left: 19px;
-          right: auto;
-          width: 1px;
-          height: auto;
-          transform: scaleY(0);
-          transform-origin: top;
-        }
-
-        .future-panel.in .future-path::before {
-          transform: scaleY(1);
-        }
-
-        .future-marker {
-          position: absolute;
-          top: 0;
-          left: -48px;
-          margin: 0;
-        }
-
-        .future-stage {
-          min-height: 112px;
-        }
-
-        .future-principles {
-          grid-template-columns: 1fr;
-          margin-top: 44px;
-        }
-
         .contact-grid {
           grid-template-columns: repeat(2, minmax(0, 1fr));
         }
@@ -2789,15 +2445,6 @@
           width: 46px;
           height: 46px;
           font-size: 16px;
-        }
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        .future-path::before,
-        .future-stage {
-          opacity: 1;
-          transform: none;
-          transition: none;
         }
       }
 
@@ -2912,8 +2559,7 @@
           <a href="#timeline">04 Achievements</a>
           <a href="#dsa">05 CP + Certs</a>
           <a href="#writing">06 Writing</a>
-          <a href="#future">07 Future</a>
-          <a href="#contact">08 Contact</a>
+          <a href="#contact">07 Contact</a>
         </div>
         <div class="nav-foot">
           Build: 2026.10<br />
@@ -2928,7 +2574,6 @@
         <div class="reveal">
           <h1>Gourav<br /><span class="gradient-name">Singh</span></h1>
           <div class="hero-sub">Full Stack Developer · Systems Builder · Practical AI</div>
-          <div class="hero-status">Upcoming Intern — GyanSys Inc.</div>
           <p class="hero-copy">
             I build AI-driven systems, scalable backend platforms, and infrastructure that fixes itself —
             solving problems that actually matter.
@@ -2966,8 +2611,6 @@
               <strong>EDUCATION</strong>
               B.E. Robotics &amp; AI — BIT Bengaluru<br />
               CGPA: 8.55 / 10
-              <strong>UPCOMING</strong>
-              Intern — GyanSys Inc.
               <strong>LOCATION</strong>
               Bengaluru, Karnataka
               <strong>CONTACT</strong>
@@ -2975,7 +2618,7 @@
             </div>
           </aside>
           <div class="about-copy reveal">
-            <p>I'm a Robotics &amp; AI engineering student at BIT Bengaluru building systems at the intersection of machine intelligence and real-world infrastructure. I'm also an upcoming intern at GyanSys Inc., where I'll learn how experienced teams ship dependable software at scale.</p>
+            <p>I'm a Robotics &amp; AI engineering student at BIT Bengaluru building systems at the intersection of machine intelligence and real-world infrastructure.</p>
             <p>My work spans a working-capital decision engine that protects cash, an AI drug-discovery pipeline that screens molecular candidates, and a chaos engineering platform that breaks infrastructure to make it stronger. I don't build tutorial projects — I build systems with architecture diagrams.</p>
             <p>When I'm not shipping code, I'm flying RC aircraft with the Aero Club, grinding DSA through TLE Eliminators, or thinking about how distributed systems fail at 3am.</p>
             <div class="now-building">
@@ -3071,73 +2714,8 @@
         </div>
       </section>
 
-      <section class="section" id="future">
-        <div class="section-label reveal">// 07 — WHERE I'M HEADED</div>
-        <div class="contact-panel future-panel reveal">
-          <div class="future-command">
-            <span>gourav@portfolio:~$ open future.txt</span>
-            <span class="future-command-meta">
-              <span>Section <b>07</b></span>
-              <span>File <b>future.txt</b></span>
-              <span>Status <b>in progress</b></span>
-            </span>
-          </div>
-
-          <header class="future-header">
-            <h2>I want to turn knowledge into work that creates value.</h2>
-            <p class="future-subtitle">From student projects to enterprise responsibility.</p>
-          </header>
-
-          <div class="future-manifesto">
-            <p>For me, iLEAD 2027 is a bridge between building independently and learning how dependable enterprise work is done. At GyanSys, I want to begin with the problem—not the tool: understand the business context, listen to the people affected, and learn how advisory, implementation, testing, change management and managed services turn an idea into an outcome that lasts.</p>
-            <p>I want to see how strong teams make trade-offs, protect quality, adapt when requirements change and remain accountable after a solution goes live. My goal is not simply to add new technology, but to use the right technology responsibly and measure success by the value it creates for customers, teams and the people who rely on it.</p>
-          </div>
-
-          <div class="future-trajectory" aria-labelledby="trajectory-title">
-            <div class="future-kicker" id="trajectory-title">The trajectory</div>
-            <div class="future-path">
-              <article class="future-stage" style="--i: 0">
-                <span class="future-marker" aria-hidden="true">01</span>
-                <span class="future-stage-label">Now</span>
-                <h3>Build foundations that earn trust.</h3>
-                <p>I am strengthening the discipline behind my work: clear thinking, reliable implementation, thoughtful testing and the habit of explaining decisions—not just presenting results.</p>
-              </article>
-              <article class="future-stage" style="--i: 1">
-                <span class="future-marker" aria-hidden="true">02</span>
-                <span class="future-stage-label">Next</span>
-                <h3>Learn enterprise delivery end to end.</h3>
-                <p>As I prepare for GyanSys, I want to learn how multidisciplinary teams translate business needs into secure, scalable and supportable solutions—from the first conversation through delivery and continuous improvement.</p>
-              </article>
-              <article class="future-stage" style="--i: 2">
-                <span class="future-marker" aria-hidden="true">03</span>
-                <span class="future-stage-label">iLEAD 2027</span>
-                <h3>Contribute with curiosity and ownership.</h3>
-                <p>I want to ask better questions, act on feedback, document what I learn and take responsibility for meaningful work. I want my progress to make the team stronger, not remain personal growth alone.</p>
-              </article>
-              <article class="future-stage" style="--i: 3">
-                <span class="future-marker" aria-hidden="true">04</span>
-                <span class="future-stage-label">Long term</span>
-                <h3>Become someone teams and clients can rely on.</h3>
-                <p>I want to grow into an engineer who connects business context with technical execution, leads with integrity and agility, and helps turn ambitious ideas into dependable outcomes with measurable value.</p>
-              </article>
-            </div>
-          </div>
-
-          <div class="future-principles" aria-label="How I want to grow">
-            <div class="future-principle"><span class="future-principle-mark" aria-hidden="true">[?]</span><div><strong>LISTEN</strong><p>Understand before designing.</p></div></div>
-            <div class="future-principle"><span class="future-principle-mark" aria-hidden="true">[!]</span><div><strong>OWN</strong><p>Be accountable for the outcome.</p></div></div>
-            <div class="future-principle"><span class="future-principle-mark" aria-hidden="true">[+]</span><div><strong>IMPROVE</strong><p>Turn feedback into lasting value.</p></div></div>
-          </div>
-
-          <div class="future-close">
-            <span class="future-close-code">&gt; principle --run</span>
-            <p>I want to leave iLEAD not simply knowing more tools, but understanding how knowledge, teamwork and accountability turn technology into lasting business impact.</p>
-          </div>
-        </div>
-      </section>
-
       <section class="section" id="contact">
-        <div class="section-label reveal">// 08 — CONTACT</div>
+        <div class="section-label reveal">// 07 — CONTACT</div>
         <div class="contact-panel reveal">
           <h2>Let's build something worth shipping</h2>
           <p class="muted">
@@ -3203,7 +2781,6 @@
     <script>
       const terminalScript = `gourav@portfolio:~$ whoami
 > Full Stack Developer | Systems Builder | Practical AI
-> Upcoming Intern — GyanSys Inc.
 
 gourav@portfolio:~$ ls projects/
 > Argus/   ChaosLab/   MolGenix/
@@ -3553,17 +3130,12 @@ gourav@portfolio:~$ `;
       }
 
       function observe() {
-        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         const observer = new IntersectionObserver((entries) => {
           entries.forEach((entry) => {
             if (!entry.isIntersecting) return;
             entry.target.classList.add("in");
-            entry.target.querySelectorAll("h2, h3, .eyebrow, .section-label").forEach((element) => {
-              if (!reduceMotion || !element.closest("#future")) decodeText(element);
-            });
-            if (entry.target.matches("h2, h3, .eyebrow, .section-label") && (!reduceMotion || !entry.target.closest("#future"))) {
-              decodeText(entry.target);
-            }
+            entry.target.querySelectorAll("h2, h3, .eyebrow, .section-label").forEach(decodeText);
+            if (entry.target.matches("h2, h3, .eyebrow, .section-label")) decodeText(entry.target);
             entry.target.querySelectorAll("[data-count]").forEach(animateCounter);
             if (entry.target.id === "timeline-line") entry.target.classList.add("in");
           });
@@ -3643,7 +3215,7 @@ gourav@portfolio:~$ `;
       });
 
       function checkRoute() {
-        const valid = ["", "#home", "#about", "#skills", "#projects", "#timeline", "#dsa", "#writing", "#future", "#contact"];
+        const valid = ["", "#home", "#about", "#skills", "#projects", "#timeline", "#dsa", "#writing", "#contact"];
         const panel = document.getElementById("not-found");
         const isKnownPath = location.pathname.endsWith("/") || location.pathname.endsWith("index.html");
         const isKnownHash = valid.includes(location.hash);
